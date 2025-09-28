@@ -19,7 +19,7 @@ export default {
 
     plugins: [
       ['expo-build-properties', { android: { 
-	kotlinVersion: '2.0.20',
+	kotlinVersion: '2.0.21',
 	newArchEnabled: true
 	 } }], 
       'expo-dev-client',
