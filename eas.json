@@ -1,0 +1,25 @@
+{
+  "cli": { "version": ">= 8.0.0" },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "android": { "autoIncrement": false },
+      "env": { "SUPABASE_URL": "@SUPABASE_URL", "SUPABASE_ANON_KEY": "@SUPABASE_ANON_KEY", "OPENWEATHER_KEY": "@OPENWEATHER_KEY", "NPM_CONFIG_LEGACY_PEER_DEPS": "1" },
+      "ios": { "autoIncrement": false }
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": { "autoIncrement": false },
+      "ios": { "autoIncrement": false }
+    },
+    "production": {
+      "android": { "autoIncrement": true },
+      "ios": { "autoIncrement": true }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
+

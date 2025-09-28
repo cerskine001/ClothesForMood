@@ -1,0 +1,73 @@
+{
+  "expo": {
+    "name": "ClothesForMood",
+    "slug": "clothes-for-mood",
+    "scheme": "clothesformood",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/icon.png",
+    "userInterfaceStyle": "light",
+
+    "jsEngine": "hermes",
+
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "newArchEnabled": true
+          }
+        }
+      ],
+      "expo-dev-client"
+    ],
+
+    "splash": {
+      "image": "./src/assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+
+    "ios": {
+      "bundleIdentifier": "com.anonymous.clothesformood",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Take garment photos for your closet",
+        "NSPhotoLibraryUsageDescription": "Pick garment photos from your library",
+        "NSPhotoLibraryAddUsageDescription": "Save processed garment photos",
+        "NSLocationWhenInUseUsageDescription": "Used to fetch local weather for outfit recommendations",
+        "NSMicrophoneUsageDescription": "This app uses the microphone for voice queries.",
+        "NSSpeechRecognitionUsageDescription": "This app uses speech recognition to transcribe your voice."
+      }
+    },
+
+    "android": {
+      "package": "com.anonymous.clothesformood",
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "CAMERA",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "RECORD_AUDIO"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+
+    "web": {
+      "favicon": "./src/assets/favicon.png"
+    },
+
+    "extra": {
+      "openweatherKey": "7bef821c59d10f2840cce323e64b1ce5",
+      "supabaseUrl": "https://fadtysbxoyeyouomzsef.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZhZHR5c2J4b3lleW91b216c2VmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTUxMDA3NDcsImV4cCI6MjA3MDY3Njc0N30.dAu5II9QSB4FX-NIqLFFDx1P6NwJm641ktQWaCLOH7g",
+      "_meta": {
+        "lastUpdated": "2025-09-14",
+        "changeNotes": "SDK 54: New Arch + dev client; voice permissions on both platforms."
+      }
+    }
+  }
+}
