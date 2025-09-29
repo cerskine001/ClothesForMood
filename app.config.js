@@ -18,10 +18,20 @@ export default {
     jsEngine: 'hermes',
 
     plugins: [
-      ['expo-build-properties', { android: { 
-	kotlinVersion: '2.0.21',
-	newArchEnabled: true
-	 } }], 
+      [
+        "expo-build-properties",
+        {
+          android: {
+            kotlinVersion: "2.1.20",         // or 2.0.21 if you prefer
+            newArchEnabled: true,
+            gradleProperties: {
+              "kotlinVersion": "2.1.20",
+              "android.kotlinVersion": "2.1.20",
+              "kspVersion": "2.1.20-2.0.1"   // pair that matches Kotlin above
+            }
+          }
+        }
+      ], 
       'expo-dev-client',
     ],
 
