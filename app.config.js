@@ -14,7 +14,7 @@ export default {
     orientation: 'portrait',
     icon: './src/assets/icon.png',
     userInterfaceStyle: 'light',
-    newArchEnabled: true,          // classic arch (recommended for @react-native-voice today)
+    newArchEnabled: false,          // classic arch (recommended for @react-native-voice today)
     jsEngine: 'hermes',
 
     plugins: [
@@ -23,7 +23,7 @@ export default {
         {
           android: {
             kotlinVersion: "2.1.20",         // or 2.0.21 if you prefer
-            newArchEnabled: true,
+            newArchEnabled: false,
             gradleProperties: {
               "kotlinVersion": "2.1.20",
               "android.kotlinVersion": "2.1.20",
